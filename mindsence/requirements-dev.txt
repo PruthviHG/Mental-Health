@@ -1,0 +1,5 @@
+# only for running the tests (not needed to use Mindsence)
+-r requirements.txt
+pytest>=8
+websocket-client>=1.7
+playwright>=1.40

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance · Mindsence</title>
+<link rel="stylesheet" href="/performance.css">
+<script src="/js/perf/perf.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a href="/" class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16h5l4-9 5 18 4-13 3 4h5"/></svg>
+      <span>Mindsence</span>
+      <span class="brand-sep">/</span>
+      <span class="brand-sub">Performance</span>
+    </a>
+    <nav class="nav">
+      <a href="#assistant-bench">vs. AI Assistants</a>
+      <a href="#graphs">Graphs</a>
+      <a href="#languages-bench">14 Locales</a>
+      <a href="#live">Live</a>
+      <a class="nav-back" href="/">← Back to chat</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- Editorial Header -->
+  <section class="intro">
+    <div class="intro-copy">
+      <div class="eyebrow" id="bench-date">Benchmark Report · Local-First Architecture</div>
+      <h1>Performance &amp; Model Benchmarks</h1>
+      <p class="lead">Measured local telemetry for Mindsence alongside published web-app &amp; assistant ranges for OpenAI ChatGPT (GPT-4o), Anthropic Claude (Sonnet), Google Gemini (2.5 Flash), and Replika / Character.AI.</p>
+    </div>
+    <div class="intro-actions">
+      <button id="refresh" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 5v6h6"/></svg>
+        <span>Refresh live ping</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Crisp 4-Column Stat Rail -->
+  <section class="stat-rail" aria-label="Headline measured metrics">
+    <div class="stat-cell">
+      <div class="stat-k">Crisis Recall (160 cases)</div>
+      <div class="stat-v" id="kpi-recall">100%</div>
+      <div class="stat-d" id="kpi-recall-sub">0 false alarms · 0.008 ms/check</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-k">Warm Page Load</div>
+      <div class="stat-v" id="kpi-load">49.8 ms</div>
+      <div class="stat-d" id="kpi-load-sub">p95 115.2 ms · cold 169.8 ms</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-k">Transfer Weight (gzip)</div>
+      <div class="stat-v" id="kpi-weight">274 KB</div>
+      <div class="stat-d" id="kpi-weight-sub">182 KB app + 92 KB local fonts</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-k">Local LLM Throughput</div>
+      <div class="stat-v" id="kpi-tps">59.7 tok/s</div>
+      <div class="stat-d" id="kpi-tps-sub">Qwen3.5 4B (Ollama) · $0/token</div>
+    </div>
+  </section>
+
+  <!-- Section 1: Real SVG Graphs Comparing Mindsence vs Frontier AI Assistants -->
+  <section id="graphs" class="block">
+    <div class="block-head">
+      <div>
+        <h2>Latency &amp; Footprint Graphs: Mindsence vs. Major AI Assistants</h2>
+        <p>Lower is faster / lighter. Mindsence values are measured locally; cloud assistant figures reflect typical observed web-client ranges.</p>
+      </div>
+      <div class="legend-inline">
+        <span><i class="swatch s-ms"></i>Mindsence (Measured)</span>
+        <span><i class="swatch s-cloud"></i>Cloud Assistants (Typical)</span>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <figure class="panel">
+        <figcaption class="panel-head">
+          <strong>Warm Page Load Latency (ms)</strong>
+          <span class="mono-note">lower is faster</span>
+        </figcaption>
+        <div id="chart-load-cmp" class="svg-host"></div>
+      </figure>
+
+      <figure class="panel">
+        <figcaption class="panel-head">
+          <strong>Initial Transfer Weight (KB gzip)</strong>
+          <span class="mono-note">lower is lighter</span>
+        </figcaption>
+        <div id="chart-weight-cmp" class="svg-host"></div>
+      </figure>
+    </div>
+
+    <div class="two-col top-gap">
+      <figure class="panel">
+        <figcaption class="panel-head">
+          <strong>Safety &amp; Language Accuracy: First-Look vs. Current (%)</strong>
+          <span class="mono-note">higher is better</span>
+        </figcaption>
+        <div id="chart-accuracy" class="svg-host"></div>
+        <div id="heldout-note" class="footnote" hidden></div>
+      </figure>
+
+      <figure class="panel">
+        <figcaption class="panel-head">
+          <strong>Browser Timing Distribution: Median vs. P95 (ms)</strong>
+          <span class="mono-note" id="browser-note">headless Chromium</span>
+        </figcaption>
+        <div id="chart-dumbbell" class="svg-host"></div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Section 2: Full AI Assistant Comparison Table -->
+  <section id="assistant-bench" class="block">
+    <div class="block-head">
+      <div>
+        <h2>Mindsence vs. OpenAI GPT, Claude, Gemini &amp; Companion Apps</h2>
+        <p>Head-to-head engineering comparison across latency, privacy, speech recognition, and running cost.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Filter benchmark categories">
+        <button type="button" class="tab active" data-filter="all">All</button>
+        <button type="button" class="tab" data-filter="speed">Latency &amp; Speed</button>
+        <button type="button" class="tab" data-filter="privacy">Privacy &amp; Cost</button>
+        <button type="button" class="tab" data-filter="safety">Safety &amp; Voice</button>
+      </div>
+    </div>
+
+    <div class="panel table-panel">
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Benchmark / Dimension</th>
+              <th class="col-ours">Mindsence (Yours)</th>
+              <th>ChatGPT (GPT-4o)</th>
+              <th>Claude (Sonnet)</th>
+              <th>Gemini (2.5 Flash)</th>
+              <th>Replika / Char.AI</th>
+            </tr>
+          </thead>
+          <tbody id="assistant-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="honest-box">
+      <strong>Scope &amp; Trade-off Note:</strong> Frontier cloud models (GPT-4o, Claude Sonnet, Gemini Pro) have 100B+ parameters and still lead on complex multi-step coding, deep research, and broad world knowledge. Mindsence is engineered specifically for <em>instant, private, zero-cost emotional companionship</em>—cutting load time by ~15–30×, screening crisis messages on-device in 0.008 ms with 100% recall, and running speech + local LLM inference with zero subscription fees.
+    </div>
+  </section>
+
+  <!-- Section 3: Project Coverage & 14-Language Matrix -->
+  <section id="languages-bench" class="block">
+    <div class="block-head">
+      <div>
+        <h2>Multilingual Accuracy Matrix (14 Languages)</h2>
+        <p>Verified crisis safety recall, precision, and language detection per locale from <code>tools/benchmark.js</code>.</p>
+      </div>
+      <div class="mono-pill" id="lang-summary">14 locales</div>
+    </div>
+
+    <div class="coverage-strip" id="coverage-grid"></div>
+
+    <div class="panel table-panel">
+      <div class="table-wrap">
+        <table class="data-table lang-table">
+          <thead>
+            <tr>
+              <th>Locale</th>
+              <th>Cases</th>
+              <th>Crisis Recall</th>
+              <th>Precision</th>
+              <th>Crisis Accuracy</th>
+              <th>Lang Detection</th>
+            </tr>
+          </thead>
+          <tbody id="lang-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Live Local Telemetry -->
+  <section id="live" class="block">
+    <div class="block-head">
+      <div>
+        <h2>Live Local Server Telemetry</h2>
+        <p id="detail">Measuring live /health round-trip and local model readiness.</p>
+      </div>
+      <span class="status-pill" id="server" role="status">Connecting</span>
+    </div>
+
+    <div class="panel live-chart-panel">
+      <div class="panel-head">
+        <div>
+          <strong id="headline">Checking live server…</strong>
+          <span class="mono-note" id="samples">No samples yet</span>
+        </div>
+        <div class="live-ms" id="latency">—</div>
+      </div>
+      <svg id="history" viewBox="0 0 640 110" preserveAspectRatio="none" role="img" aria-label="Live server latency graph"></svg>
+    </div>
+
+    <div class="two-col top-gap">
+      <div class="panel">
+        <div class="panel-head"><strong>Active Services</strong><span class="mono-note">runtime</span></div>
+        <div id="services" class="kv-list"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><strong>Local Speech Models</strong><span class="mono-note" id="recognizer">checking…</span></div>
+        <div id="languages" class="kv-list"></div>
+        <div class="footnote" id="switching"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>Mindsence Benchmark Suite · Measured locally via <code>tools/benchmark.js</code> &amp; Chromium</span>
+    <span>Live telemetry polls <code>/health</code> every 10s while visible</span>
+  </footer>
+  <noscript>Enable JavaScript to render benchmark graphs and live telemetry.</noscript>
+</main>
+</body>
+</html>

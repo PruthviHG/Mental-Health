@@ -1,0 +1,20 @@
+MINDSENCE v34  |  Windows  |  Private copy
+
+This archive contains a live Fish Audio API key in .env. Anyone with the
+archive can read the key and spend the owner's credits. Keep it private.
+Do not post the archive or upload this folder to a public repository.
+
+1. Extract all files into a new folder. Keep .env beside run.bat.
+2. Connect to the internet and double-click run.bat. Install Google Chrome
+   if needed. The launcher checks for Python and sets up dependencies.
+3. Allow time for the first setup. Speech models (about 1 GB) and the
+   search utility download separately. If a local chat model is needed,
+   the installer can download up to 2 GB more. Setup tests use Fish credits.
+4. Keep the terminal open. Use the Chrome tab it opens or the local address
+   shown in the terminal. A new installation starts with no user accounts.
+5. Create a local account. Click the microphone and allow access. Check the
+   level meter, and choose the right microphone if the meter stays flat.
+6. In English mode, speak English, Hindi or Kannada for English replies.
+   Choose Hindi or Kannada for replies in that language.
+
+To start again later, double-click run.bat in the same folder.

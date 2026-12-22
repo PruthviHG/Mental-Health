@@ -1,0 +1,12 @@
+# Everything needed to run Mindsence. run.bat installs all of it automatically; nothing here is optional.
+flask>=3.0
+flask-cors>=4.0
+flask-sock>=0.7
+brotli>=1.1            # smaller downloads (Mindsence falls back to gzip without it)
+reportlab>=4.0         # PDF report for the optional self-check
+numpy>=1.24
+soundfile>=0.12
+onnxruntime>=1.17
+kaldi-native-fbank>=1.20
+sherpa-onnx==1.12.40   # speech recognition (SenseVoice/Whisper), VAD, voice emotion (pinned: this exact version is the one tested)
+vaderSentiment>=3.3.2  # text sentiment (English); other languages are read by the language model
