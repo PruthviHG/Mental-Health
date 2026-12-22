@@ -1,0 +1,628 @@
+{
+ "version": 1,
+ "levels": [
+  "Looks steady",
+  "Worth some care",
+  "Worth talking to someone"
+ ],
+ "disclaimers": [
+  "This self-check is not a medical test and it does not give a diagnosis. Only a qualified health professional can diagnose a condition.",
+  "The percentages show how strongly your answers match each area. They are not the chance that you have a disorder.",
+  "Results can change with your week, your sleep and your mood. Treat them as a snapshot.",
+  "Mindsence is a supportive companion. It is not a doctor, therapist or emergency service.",
+  "If you are in danger or thinking about harming yourself, contact your local emergency number or a crisis line now."
+ ],
+ "helplines": [
+  {
+   "region": "India",
+   "name": "Tele-MANAS (24x7, free)",
+   "contact": "14416"
+  },
+  {
+   "region": "USA and Canada",
+   "name": "988 Suicide and Crisis Lifeline",
+   "contact": "Call or text 988"
+  },
+  {
+   "region": "UK and Ireland",
+   "name": "Samaritans",
+   "contact": "116 123"
+  },
+  {
+   "region": "Anywhere",
+   "name": "Find a helpline",
+   "contact": "findahelpline.com"
+  }
+ ],
+ "areas": [
+  {
+   "id": "mood",
+   "emoji": "🌧️",
+   "name": "Mood",
+   "title": "Low mood",
+   "instrument": "PHQ-9 (Patient Health Questionnaire-9)",
+   "citation": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med. 2001;16(9):606-613.",
+   "licence": "Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission is required to reproduce, translate, display or distribute it.",
+   "intro": "Over the last 2 weeks, how often have you been bothered by the following?",
+   "labels": [
+    "Not at all",
+    "Several days",
+    "More than half the days",
+    "Nearly every day"
+   ],
+   "values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    {
+     "t": "Little interest or pleasure in doing things"
+    },
+    {
+     "t": "Feeling down, depressed, or hopeless"
+    },
+    {
+     "t": "Trouble falling or staying asleep, or sleeping too much"
+    },
+    {
+     "t": "Feeling tired or having little energy"
+    },
+    {
+     "t": "Poor appetite or overeating"
+    },
+    {
+     "t": "Feeling bad about yourself, or that you are a failure or have let yourself or your family down"
+    },
+    {
+     "t": "Trouble concentrating on things, such as reading or watching television"
+    },
+    {
+     "t": "Moving or speaking so slowly that other people could notice. Or the opposite: being so fidgety or restless that you move around a lot more than usual"
+    },
+    {
+     "t": "Thoughts that you would be better off dead, or of hurting yourself in some way",
+     "safety": true
+    }
+   ],
+   "min": 0,
+   "max": 27,
+   "polarity": "symptom",
+   "bands": [
+    {
+     "max": 4,
+     "level": 0
+    },
+    {
+     "max": 9,
+     "level": 1
+    },
+    {
+     "max": 27,
+     "level": 2
+    }
+   ],
+   "cutoffNote": "Published screening cut-off: 10 or more (about 88% sensitivity and 88% specificity for major depression in the original study). The 5 to 9 band is the standard 'mild' range.",
+   "explain": "How strongly your answers match low mood.",
+   "tips": {
+    "1": [
+     "Pick one small, doable thing today that used to feel good or useful, and do it for 10 minutes. Starting small is the point.",
+     "Get outside in daylight for 15 to 20 minutes. Even a slow walk counts.",
+     "Keep a steady wake-up time, even after a bad night.",
+     "Tell one person you trust how the week has been."
+    ],
+    "2": [
+     "Please think about talking to a doctor, counsellor or therapist. Low mood that lasts weeks is common and it is treatable.",
+     "Until then, keep to the basics: regular sleep, one meal you enjoy, one short walk.",
+     "Do not carry this alone. Tell one person you trust."
+    ]
+   }
+  },
+  {
+   "id": "worry",
+   "emoji": "🌀",
+   "name": "Worry",
+   "title": "Worry and anxiety",
+   "instrument": "GAD-7 (Generalized Anxiety Disorder-7)",
+   "citation": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med. 2006;166(10):1092-1097.",
+   "licence": "Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission is required to reproduce, translate, display or distribute it.",
+   "intro": "Over the last 2 weeks, how often have you been bothered by the following?",
+   "labels": [
+    "Not at all",
+    "Several days",
+    "More than half the days",
+    "Nearly every day"
+   ],
+   "values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    {
+     "t": "Feeling nervous, anxious or on edge"
+    },
+    {
+     "t": "Not being able to stop or control worrying"
+    },
+    {
+     "t": "Worrying too much about different things"
+    },
+    {
+     "t": "Trouble relaxing"
+    },
+    {
+     "t": "Being so restless that it is hard to sit still"
+    },
+    {
+     "t": "Becoming easily annoyed or irritable"
+    },
+    {
+     "t": "Feeling afraid, as if something awful might happen"
+    }
+   ],
+   "min": 0,
+   "max": 21,
+   "polarity": "symptom",
+   "bands": [
+    {
+     "max": 4,
+     "level": 0
+    },
+    {
+     "max": 9,
+     "level": 1
+    },
+    {
+     "max": 21,
+     "level": 2
+    }
+   ],
+   "cutoffNote": "Published screening cut-off: 10 or more (about 89% sensitivity and 82% specificity for generalized anxiety disorder). The 5 to 9 band is the standard 'mild' range.",
+   "explain": "How strongly your answers match worry and anxiety.",
+   "tips": {
+    "1": [
+     "Try slow breathing for 2 minutes: in for 4 counts, out for 6. A longer breath out calms the body.",
+     "Give worries a 15-minute slot each day. When one shows up at other times, tell it 'later'.",
+     "Cut back on late caffeine and on doom-scrolling the news.",
+     "Write the worry down, then ask: can I act on this today? If yes, do the first step. If not, let it sit on the page."
+    ],
+    "2": [
+     "Please think about talking to a doctor or therapist. Anxiety is very treatable, and approaches such as CBT work well.",
+     "Keep doing slow breathing and short walks every day.",
+     "Do not avoid everything that scares you. Face one small step at a time, with support if possible."
+    ]
+   }
+  },
+  {
+   "id": "social",
+   "emoji": "🫧",
+   "name": "Social comfort",
+   "title": "Social anxiety",
+   "instrument": "Mini-SPIN (Mini Social Phobia Inventory)",
+   "citation": "Connor KM, Kobak KA, Churchill LE, Katzelnick D, Davidson JRT. Mini-SPIN: a brief screening assessment for generalized social anxiety disorder. Depress Anxiety. 2001;14(2):137-140.",
+   "licence": "Freely published in the scientific literature for screening and research use.",
+   "intro": "During the past week, how much did the following bother you?",
+   "labels": [
+    "Not at all",
+    "A little bit",
+    "Somewhat",
+    "Very much",
+    "Extremely"
+   ],
+   "values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "items": [
+    {
+     "t": "Fear of embarrassment causes me to avoid doing things or speaking to people"
+    },
+    {
+     "t": "I avoid activities in which I am the center of attention"
+    },
+    {
+     "t": "Being embarrassed or looking stupid are among my worst fears"
+    }
+   ],
+   "min": 0,
+   "max": 12,
+   "polarity": "symptom",
+   "bands": [
+    {
+     "max": 3,
+     "level": 0
+    },
+    {
+     "max": 5,
+     "level": 1
+    },
+    {
+     "max": 12,
+     "level": 2
+    }
+   ],
+   "cutoffNote": "Published screening cut-off: 6 or more (about 89% sensitivity and 90% specificity in the original study). The 4 to 5 band is a Mindsence rough guide.",
+   "explain": "How strongly your answers match social anxiety.",
+   "tips": {
+    "1": [
+     "Build a small ladder: say hi to one person, then ask one question, then stay for a short chat. Move up one step each week.",
+     "When you talk, put your attention on the other person, not on how you look. It lowers the pressure.",
+     "Most people notice far less of your 'mistakes' than you think."
+    ],
+    "2": [
+     "Please think about talking to a therapist. CBT for social anxiety has strong results.",
+     "Practise with someone safe first: a friend, a sibling, or a support group.",
+     "Try not to cancel plans. Stay a short time instead. Each visit teaches your brain it is safe."
+    ]
+   }
+  },
+  {
+   "id": "past",
+   "emoji": "⏪",
+   "name": "Stuck in the past",
+   "title": "Rumination (dwelling on the past)",
+   "instrument": "Ruminative Responses Scale, brooding subscale (RRS-Brooding)",
+   "citation": "Treynor W, Gonzalez R, Nolen-Hoeksema S. Rumination reconsidered: a psychometric analysis. Cognit Ther Res. 2003;27(3):247-259.",
+   "licence": "Published in the scientific literature for research use. Items are quoted from Table 2 of the cited analysis.",
+   "intro": "When you feel down, sad or depressed, what do you generally do? Answer for what you actually do, not what you think you should do.",
+   "labels": [
+    "Almost never",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "items": [
+    {
+     "t": "Think \"What am I doing to deserve this?\""
+    },
+    {
+     "t": "Think \"Why do I always react this way?\""
+    },
+    {
+     "t": "Think about a recent situation, wishing it had gone better"
+    },
+    {
+     "t": "Think \"Why do I have problems other people don't have?\""
+    },
+    {
+     "t": "Think \"Why can't I handle things better?\""
+    }
+   ],
+   "min": 5,
+   "max": 20,
+   "polarity": "symptom",
+   "bands": [
+    {
+     "max": 9,
+     "level": 0
+    },
+    {
+     "max": 13,
+     "level": 1
+    },
+    {
+     "max": 20,
+     "level": 2
+    }
+   ],
+   "cutoffNote": "There is no clinical cut-off for this scale. The bands are a Mindsence rough guide. A high score means you tend to replay and question the past, which is linked to low mood and worry.",
+   "explain": "How strongly your answers match dwelling on the past.",
+   "tips": {
+    "1": [
+     "When a replay starts, write the thought down. Then ask: what is one thing I can do about it now?",
+     "Set a 10-minute 'reflection window'. Outside it, move your attention to something absorbing: a walk, music, cooking, a game.",
+     "Talk to yourself the way you would talk to a friend who made the same mistake."
+    ],
+    "2": [
+     "Replaying the past is tiring. Try the write-it-down, then 'one step now' habit every time.",
+     "Reduce triggers: old photos, an ex's profile, or late-night scrolling.",
+     "A therapist can teach skills for this, such as rumination-focused CBT and mindfulness. Please think about trying it."
+    ]
+   }
+  },
+  {
+   "id": "energy",
+   "emoji": "🔋",
+   "name": "Energy and wellbeing",
+   "title": "General wellbeing",
+   "instrument": "WHO-5 Well-Being Index",
+   "citation": "World Health Organization Regional Office for Europe. Well-Being Measures in Primary Health Care: the DepCare Project. Copenhagen: WHO; 1998. Topp CW et al. Psychother Psychosom. 2015;84(3):167-176.",
+   "licence": "The WHO-5 is free to use. Authors and source must be acknowledged: World Health Organization, 1998.",
+   "intro": "Over the last 2 weeks:",
+   "labels": [
+    "At no time",
+    "Some of the time",
+    "Less than half the time",
+    "More than half the time",
+    "Most of the time",
+    "All of the time"
+   ],
+   "values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "items": [
+    {
+     "t": "I have felt cheerful and in good spirits"
+    },
+    {
+     "t": "I have felt calm and relaxed"
+    },
+    {
+     "t": "I have felt active and vigorous"
+    },
+    {
+     "t": "I woke up feeling fresh and rested"
+    },
+    {
+     "t": "My daily life has been filled with things that interest me"
+    }
+   ],
+   "mult": 4,
+   "min": 0,
+   "max": 100,
+   "polarity": "wellbeing",
+   "bands": [
+    {
+     "max": 50,
+     "level": 2
+    },
+    {
+     "max": 60,
+     "level": 1
+    },
+    {
+     "max": 100,
+     "level": 0
+    }
+   ],
+   "cutoffNote": "Published guidance: a score of 50 or lower suggests a further check for low mood or burnout. The 51 to 60 band is a Mindsence rough guide.",
+   "explain": "How far your answers are from high wellbeing.",
+   "tips": {
+    "1": [
+     "Protect your sleep: same bedtime and wake-up time, screens away 30 minutes before bed.",
+     "Get daylight in the first hour after waking.",
+     "Add one thing each day that interests you, even for 10 minutes."
+    ],
+    "2": [
+     "Your energy and mood look low. Please think about a check-up with a doctor, who can look at sleep, stress and health causes.",
+     "Keep the basics going: sleep, food, light, a short walk.",
+     "Be gentle with your to-do list this week."
+    ]
+   }
+  },
+  {
+   "id": "connect",
+   "emoji": "🤝",
+   "name": "Connection",
+   "title": "Loneliness",
+   "instrument": "Three-Item Loneliness Scale (short UCLA-based scale)",
+   "citation": "Hughes ME, Waite LJ, Hawkley LC, Cacioppo JT. A short scale for measuring loneliness in large surveys. Res Aging. 2004;26(6):655-672.",
+   "licence": "Published in the scientific literature for research use. The scale has no official cut-off; the bands are a Mindsence rough guide.",
+   "intro": "Please answer for how you feel in general:",
+   "labels": [
+    "Hardly ever",
+    "Some of the time",
+    "Often"
+   ],
+   "values": [
+    1,
+    2,
+    3
+   ],
+   "items": [
+    {
+     "t": "How often do you feel that you lack companionship?"
+    },
+    {
+     "t": "How often do you feel left out?"
+    },
+    {
+     "t": "How often do you feel isolated from others?"
+    }
+   ],
+   "min": 3,
+   "max": 9,
+   "polarity": "symptom",
+   "bands": [
+    {
+     "max": 4,
+     "level": 0
+    },
+    {
+     "max": 5,
+     "level": 1
+    },
+    {
+     "max": 9,
+     "level": 2
+    }
+   ],
+   "cutoffNote": "There is no official cut-off. A total of 6 or more is often used in research to mean frequent loneliness. The bands here are a Mindsence rough guide.",
+   "explain": "How strongly your answers match feeling lonely.",
+   "tips": {
+    "1": [
+     "Send one message today to someone you have not talked to for a while. Short is fine.",
+     "Pick one regular activity with other people: a class, a club, a game night, a walk group.",
+     "Choose a call or a meet-up over scrolling when you can."
+    ],
+    "2": [
+     "Feeling alone is common and it can change. Try to plan one social thing this week, even a small one.",
+     "Volunteering or a group around something you like makes it easier to talk.",
+     "If loneliness feels heavy, a counsellor can help. Please think about it."
+    ]
+   }
+  },
+  {
+   "id": "bounce",
+   "emoji": "🌱",
+   "name": "Bounce-back",
+   "title": "Resilience",
+   "instrument": "Brief Resilience Scale (BRS)",
+   "citation": "Smith BW, Dalen J, Wiggins K, Tooley E, Christopher P, Bernard J. The Brief Resilience Scale: assessing the ability to bounce back. Int J Behav Med. 2008;15(3):194-200.",
+   "licence": "Free to use for research and education with proper citation. Authors acknowledged: Smith et al., 2008.",
+   "intro": "Please say how much you agree with each sentence:",
+   "labels": [
+    "Strongly disagree",
+    "Disagree",
+    "Neutral",
+    "Agree",
+    "Strongly agree"
+   ],
+   "values": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "items": [
+    {
+     "t": "I tend to bounce back quickly after hard times"
+    },
+    {
+     "t": "I have a hard time making it through stressful events",
+     "rev": true
+    },
+    {
+     "t": "It does not take me long to recover from a stressful event"
+    },
+    {
+     "t": "It is hard for me to snap back when something bad happens",
+     "rev": true
+    },
+    {
+     "t": "I usually come through difficult times with little trouble"
+    },
+    {
+     "t": "I tend to take a long time to get over set-backs in my life",
+     "rev": true
+    }
+   ],
+   "mean": true,
+   "min": 1,
+   "max": 5,
+   "polarity": "wellbeing",
+   "bands": [
+    {
+     "max": 2.99,
+     "level": 2
+    },
+    {
+     "max": 5,
+     "level": 0
+    }
+   ],
+   "cutoffNote": "Published ranges: 1.00 to 2.99 low, 3.00 to 4.30 normal, 4.31 to 5.00 high resilience. The average of the six answers is used.",
+   "explain": "How far your answers are from strong bounce-back.",
+   "tips": {
+    "1": [],
+    "2": [
+     "Remember a hard time you got through. Write down what helped.",
+     "Keep simple routines when life is rough: sleep, meals, a walk.",
+     "Ask for help early. It is a strength, not a weakness.",
+     "Celebrate small wins. Recovery is built from them."
+    ]
+   }
+  }
+ ],
+ "habits": [
+  {
+   "id": "outside",
+   "emoji": "🌤️",
+   "q": "On how many days this week did you spend at least 15 minutes outside?",
+   "options": [
+    "0 to 1 days",
+    "2 to 3 days",
+    "4 to 5 days",
+    "6 to 7 days"
+   ],
+   "flag": [
+    0,
+    1
+   ],
+   "tip": "Go outside for 15 minutes every day, ideally in the morning. Daylight and a short walk lift mood and help sleep."
+  },
+  {
+   "id": "social_media",
+   "emoji": "📱",
+   "q": "About how much time do you spend on social media each day?",
+   "options": [
+    "Under 1 hour",
+    "1 to 2 hours",
+    "2 to 4 hours",
+    "More than 4 hours"
+   ],
+   "flag": [
+    2,
+    3
+   ],
+   "tip": "Try cutting social media by 30 minutes a day. Mute accounts that make you compare yourself, and keep the first and last hour of the day phone-free."
+  },
+  {
+   "id": "sleep",
+   "emoji": "🌙",
+   "q": "How many hours do you usually sleep at night?",
+   "options": [
+    "Under 5 hours",
+    "5 to 6 hours",
+    "7 to 8 hours",
+    "More than 9 hours"
+   ],
+   "flag": [
+    0,
+    1,
+    3
+   ],
+   "tip": "Aim for 7 to 8 hours with a steady bedtime and wake-up time. Keep screens and caffeine away from the evening."
+  },
+  {
+   "id": "move",
+   "emoji": "🚶",
+   "q": "On how many days this week did you move your body for 20 minutes or more?",
+   "options": [
+    "0 to 1 days",
+    "2 to 3 days",
+    "4 to 5 days",
+    "6 to 7 days"
+   ],
+   "flag": [
+    0,
+    1
+   ],
+   "tip": "Start with a 10-minute walk after a meal. Regular movement helps mood, worry and sleep."
+  },
+  {
+   "id": "talk",
+   "emoji": "💬",
+   "q": "This week, how often did you have a real conversation with someone you trust?",
+   "options": [
+    "Not once",
+    "Once",
+    "A few times",
+    "Most days"
+   ],
+   "flag": [
+    0,
+    1
+   ],
+   "tip": "Have one real conversation each week with someone you trust. A call or a walk together is better than a message."
+  }
+ ]
+}
