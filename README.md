@@ -1,4 +1,6 @@
-# 🤍 Mindsence — Safe Space
+# 🤍 Mindsence — Ai Powered Mental Health Assistant With Sentiment Analysis 
+
+A Safe Space
 
 A private, fully local AI companion for mental wellness. Mindsence is a voice-and-text chat friend that listens to *how* you sound (not just what you say), replies in a soft, healing voice, and surrounds you with calming visuals, ambient music, immersive video rooms, and mindful mini-games.
 
